@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Roshan Kumar — Software Engineer & AI/ML Engineer</title>
+<meta name="description" content="Roshan Kumar — Software Engineer building AI-enabled, production-grade systems. FastAPI, ML/DL, LLM integration, full-stack platforms." />
+<meta name="theme-color" content="#070812" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Roshan Kumar — Software Engineer & AI/ML Engineer" />
+<meta property="og:description" content="AI-enabled, production-grade systems — from ML scoring engines to full-stack platforms." />
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%237c5cff%22>◆</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <span class="preloader-mark">RK</span>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR (desktop only) ============ -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#home" class="logo" data-cursor="link">
+      <span class="logo-mark">RK</span><span class="logo-dot"></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="#about" class="nav-link" data-section="about"><i class="fa-solid fa-user"></i>About</a>
+      <a href="#skills" class="nav-link" data-section="skills"><i class="fa-solid fa-layer-group"></i>Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+      <a href="#experience" class="nav-link" data-section="experience"><i class="fa-solid fa-briefcase"></i>Experience</a>
+      <a href="#contact" class="nav-link" data-section="contact"><i class="fa-solid fa-paper-plane"></i>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-resume" href="assets/Roshan_Kumar_Resume.pdf" download="Roshan_Kumar_Resume.pdf">
+        <i class="fa-solid fa-arrow-down-to-line"></i><span>Resume</span>
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link"><i class="fa-solid fa-house"></i>Home</a>
+  <a href="#about" class="mobile-link"><i class="fa-solid fa-user"></i>About</a>
+  <a href="#skills" class="mobile-link"><i class="fa-solid fa-layer-group"></i>Skills</a>
+  <a href="#projects" class="mobile-link"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+  <a href="#experience" class="mobile-link"><i class="fa-solid fa-briefcase"></i>Experience</a>
+  <a href="#contact" class="mobile-link"><i class="fa-solid fa-paper-plane"></i>Contact</a>
+  <a class="btn btn-primary mobile-resume" href="assets/Roshan_Kumar_Resume.pdf" download="Roshan_Kumar_Resume.pdf">
+    <i class="fa-solid fa-arrow-down-to-line"></i> Download Resume
+  </a>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+  <div class="hero-inner container">
+    <p class="hero-eyebrow reveal-up">
+      <span class="status-dot"></span> Open to Software Engineering & AI/ML roles
+    </p>
+
+    <h1 class="hero-title reveal-up" style="--d:0.05s">
+      Hi, I'm <span class="grad-text">Roshan Kumar</span>
+    </h1>
+
+    <h2 class="hero-role reveal-up" style="--d:0.15s">
+      <span id="typewriter" class="typewriter"></span><span class="cursor-blink">|</span>
+    </h2>
+
+    <p class="hero-desc reveal-up" style="--d:0.25s">
+      I design and ship <strong>AI-enabled, production-grade systems</strong> end to end — backend
+      services, REST/WebSocket APIs, ML scoring engines, and LLM-powered features. Two full-stack
+      platforms shipped solo, complete with risk engines, confidence-gated automation, and real-time
+      alerting.
+    </p>
+
+    <div class="hero-cta reveal-up" style="--d:0.35s">
+      <a href="assets/Roshan_Kumar_Resume.pdf" download="Roshan_Kumar_Resume.pdf" class="btn btn-primary btn-lg magnetic">
+        <i class="fa-solid fa-arrow-down-to-line"></i> Download Resume
+      </a>
+      <a href="#projects" class="btn btn-ghost btn-lg magnetic">
+        <i class="fa-solid fa-diagram-project"></i> View Projects
+      </a>
+    </div>
+
+    <div class="hero-stats reveal-up" style="--d:0.45s">
+      <div class="stat">
+        <span class="stat-num" data-count="6">0</span>
+        <span class="stat-label">Projects shipped</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="2">0</span>
+        <span class="stat-label">Live in production</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="135" data-suffix="%">0</span>
+        <span class="stat-label">Client perf. improvement</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="13">0</span>
+        <span class="stat-label">API routers, 1 backend</span>
+      </div>
+    </div>
+
+    <div class="hero-social reveal-up" style="--d:0.5s">
+      <a href="https://github.com/Rk07roar" target="_blank" rel="noopener" aria-label="GitHub" class="social-btn magnetic"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/roshan-kumar-081913266/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-btn magnetic"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://kaggle.com/rks0705" target="_blank" rel="noopener" aria-label="Kaggle" class="social-btn magnetic"><i class="fa-brands fa-kaggle"></i></a>
+      <a href="mailto:07rks05@gmail.com" aria-label="Email" class="social-btn magnetic"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+919311565574" aria-label="Phone" class="social-btn magnetic"><i class="fa-solid fa-phone"></i></a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span>Scroll</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>FastAPI</span><span>•</span><span>Python</span><span>•</span><span>PyTorch</span><span>•</span>
+    <span>XGBoost</span><span>•</span><span>CatBoost</span><span>•</span><span>LightGBM</span><span>•</span>
+    <span>React</span><span>•</span><span>Docker</span><span>•</span><span>PostgreSQL</span><span>•</span>
+    <span>Redis</span><span>•</span><span>LLM / OpenAI / Claude</span><span>•</span><span>WebSockets</span><span>•</span>
+    <span>FastAPI</span><span>•</span><span>Python</span><span>•</span><span>PyTorch</span><span>•</span>
+    <span>XGBoost</span><span>•</span><span>CatBoost</span><span>•</span><span>LightGBM</span><span>•</span>
+    <span>React</span><span>•</span><span>Docker</span><span>•</span><span>PostgreSQL</span><span>•</span>
+    <span>Redis</span><span>•</span><span>LLM / OpenAI / Claude</span><span>•</span><span>WebSockets</span><span>•</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-tag reveal-up"><i class="fa-solid fa-user-astronaut"></i>About Me</p>
+    <h2 class="section-title reveal-up">Turning ambiguous ideas into <span class="grad-text">shipped systems</span></h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal-up">
+        <p>
+          I'm a Software Engineer focused on AI-enabled systems — the kind that combine backend
+          engineering, classical ML, deep learning, and LLM integration into one working product,
+          not a notebook demo.
+        </p>
+        <p>
+          I've independently designed and shipped two full-stack platforms with integrated risk
+          engines, confidence-gated automation controls, and real-time event-driven alerting —
+          blending classical ML (XGBoost, CatBoost, LightGBM), deep learning (PyTorch), and LLM API
+          integration (OpenAI, Anthropic Claude, Ollama). I'm comfortable turning ambiguous
+          requirements into clear, scalable technical solutions, and explaining trade-offs —
+          accuracy, latency, cost — to both technical and non-technical stakeholders.
+        </p>
+        <div class="about-badges">
+          <span class="badge"><i class="fa-solid fa-graduation-cap"></i> B.Tech CSE — Galgotias University</span>
+          <span class="badge"><i class="fa-solid fa-trophy"></i> Winner — Y Academy Hackathon 2025</span>
+          <span class="badge"><i class="fa-solid fa-earth-americas"></i> Duke University Online Hackathon</span>
+        </div>
+      </div>
+
+      <div class="about-card reveal-up">
+        <div class="orbit-wrap">
+          <div class="orbit-avatar">
+            <span>RK</span>
+          </div>
+          <div class="orbit-ring orbit-ring-1"></div>
+          <div class="orbit-ring orbit-ring-2"></div>
+          <div class="orbit-chip chip-1"><i class="fa-solid fa-robot"></i> ML</div>
+          <div class="orbit-chip chip-2"><i class="fa-brands fa-python"></i> Python</div>
+          <div class="orbit-chip chip-3"><i class="fa-solid fa-bolt"></i> FastAPI</div>
+          <div class="orbit-chip chip-4"><i class="fa-solid fa-brain"></i> LLM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <p class="section-tag reveal-up"><i class="fa-solid fa-screwdriver-wrench"></i>What I Work With</p>
+    <h2 class="section-title reveal-up">Skills & <span class="grad-text">Technologies</span></h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Software Engineering</h3>
+        <p>Python, JavaScript, clean & testable code, Git, CI/CD pipelines, SQL, debugging</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-plug"></i></div>
+        <h3>APIs & Integration</h3>
+        <p>REST & WebSocket API design, JWT auth, service-to-service integration, Postman</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+        <h3>LLM & AI Integration</h3>
+        <p>OpenAI API, Anthropic Claude API, Ollama (local LLM serving), prompt design</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Machine Learning</h3>
+        <p>Scikit-learn, XGBoost, CatBoost, LightGBM, TensorFlow, PyTorch, hyperparameter tuning</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+        <h3>Workflow & Automation</h3>
+        <p>Pipeline design (data→model→decision→execution), risk engines, confidence gating</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+        <h3>Data & Cloud</h3>
+        <p>PostgreSQL, SQLite, Redis, Pandas, NumPy, Docker, cloud deployment (Render)</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-brands fa-react"></i></div>
+        <h3>Frontend</h3>
+        <p>React, Vite, Tailwind CSS</p>
+      </div>
+
+      <div class="skill-card reveal-up">
+        <div class="skill-icon"><i class="fa-solid fa-spider"></i></div>
+        <h3>Other</h3>
+        <p>Web scraping (BeautifulSoup, Selenium), Zerodha Kite Connect, stakeholder comms</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-tag reveal-up"><i class="fa-solid fa-star"></i>Featured Work</p>
+    <h2 class="section-title reveal-up">Projects that <span class="grad-text">actually run</span></h2>
+    <p class="section-sub reveal-up">Six shipped builds — two of them live in production right now. Click "Live Preview" to load the real running site.</p>
+
+    <div class="projects-grid" id="projectsGrid">
+      <!-- injected by script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section section-alt">
+  <div class="container">
+    <p class="section-tag reveal-up"><i class="fa-solid fa-briefcase"></i>Career So Far</p>
+    <h2 class="section-title reveal-up">Experience & <span class="grad-text">Education</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-date">2024 — Present</span>
+          <h3>ML & Data Science Consultant — Freelance</h3>
+          <ul>
+            <li>Engineered and shipped backend services and automation pipelines connecting ML models to client-facing applications via REST APIs, enabling secure, real-time inference in production.</li>
+            <li>Collaborated directly with business stakeholders to translate ambiguous requirements into clear, scalable technical solutions; communicated trade-offs to non-technical audiences.</li>
+            <li>Built and optimized supervised/unsupervised ML models (Scikit-learn), achieving a <strong>135% improvement</strong> in client system performance through tuning and feature engineering.</li>
+            <li>Automated large-scale data collection (BeautifulSoup, Selenium) and built data pipelines & visualizations (Pandas, Matplotlib, Seaborn).</li>
+            <li>Debugged and refactored production codebases, improving reliability, scalability, and maintainability.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-date">2020 — 2024</span>
+          <h3>B.Tech, Computer Science & Engineering — Galgotias University</h3>
+          <p>CGPA: 7.8 / 10</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"><i class="fa-solid fa-book"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-date">2019</span>
+          <h3>Senior Secondary (Class XII, PCM) — Baldwin Farm Area High School, CBSE</h3>
+          <p>73%</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-up">
+        <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-date">2017</span>
+          <h3>Secondary (Class X) — Baldwin Farm Area High School, CBSE</h3>
+          <p>CGPA: 8.8 / 10</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="achievements">
+      <div class="achievement-card reveal-up">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <h4>Winner — Y Academy Hackathon 2025</h4>
+          <p>Applied ML problem-solving under competitive conditions.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal-up">
+        <i class="fa-solid fa-globe"></i>
+        <div>
+          <h4>Participant — Duke University Online Hackathon</h4>
+          <p>Global cohort of data science practitioners.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section contact-section">
+  <div class="hero-glow hero-glow-3" aria-hidden="true"></div>
+  <div class="container">
+    <p class="section-tag reveal-up"><i class="fa-solid fa-paper-plane"></i>Get In Touch</p>
+    <h2 class="section-title reveal-up">Let's build something <span class="grad-text">worth shipping</span></h2>
+    <p class="section-sub reveal-up">Have a role, a project, or just want to talk architecture? My inbox is open.</p>
+
+    <div class="contact-grid">
+      <a href="mailto:07rks05@gmail.com" class="contact-card reveal-up magnetic">
+        <i class="fa-solid fa-envelope"></i>
+        <span class="contact-label">Email</span>
+        <span class="contact-value">07rks05@gmail.com</span>
+      </a>
+      <a href="tel:+919311565574" class="contact-card reveal-up magnetic">
+        <i class="fa-solid fa-phone"></i>
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">+91 93115 65574</span>
+      </a>
+      <a href="https://www.linkedin.com/in/roshan-kumar-081913266/" target="_blank" rel="noopener" class="contact-card reveal-up magnetic">
+        <i class="fa-brands fa-linkedin-in"></i>
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">Roshan Kumar</span>
+      </a>
+      <a href="https://github.com/Rk07roar" target="_blank" rel="noopener" class="contact-card reveal-up magnetic">
+        <i class="fa-brands fa-github"></i>
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/Rk07roar</span>
+      </a>
+      <a href="https://kaggle.com/rks0705" target="_blank" rel="noopener" class="contact-card reveal-up magnetic">
+        <i class="fa-brands fa-kaggle"></i>
+        <span class="contact-label">Kaggle</span>
+        <span class="contact-value">kaggle.com/rks0705</span>
+      </a>
+    </div>
+
+    <a href="assets/Roshan_Kumar_Resume.pdf" download="Roshan_Kumar_Resume.pdf" class="btn btn-primary btn-lg magnetic reveal-up" style="margin-top:2.5rem;">
+      <i class="fa-solid fa-arrow-down-to-line"></i> Download Full Resume (PDF)
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Roshan Kumar. Built from scratch — no templates.</span>
+    <a href="#home" class="footer-top magnetic"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+</footer>
+
+<!-- ============ LIVE PREVIEW MODAL ============ -->
+<div class="live-modal" id="liveModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="live-modal-backdrop" id="liveModalBackdrop"></div>
+  <div class="live-modal-panel">
+    <div class="browser-chrome">
+      <div class="browser-dots"><span></span><span></span><span></span></div>
+      <div class="browser-url"><i class="fa-solid fa-lock"></i><span id="liveModalUrl">https://</span></div>
+      <div class="browser-actions">
+        <a href="#" id="liveModalOpenNewTab" target="_blank" rel="noopener" class="browser-action" aria-label="Open in new tab"><i class="fa-solid fa-up-right-from-square"></i></a>
+        <button class="browser-action" id="liveModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+    <div class="browser-body">
+      <div class="browser-loading" id="browserLoading">
+        <div class="spinner"></div>
+        <p>Connecting to live server<span id="loadingDots">...</span></p>
+        <p class="browser-loading-sub" id="loadingSub"></p>
+      </div>
+      <iframe id="liveModalIframe" title="Live project preview" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
