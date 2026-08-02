@@ -76,7 +76,9 @@
       tagline: "City Management Platform",
       period: "2025",
       featured: false,
-      live: false,
+      live: true,
+      liveUrl: "https://nagar-setu-n3xy.onrender.com/",
+      liveNote: "Free-tier host — first load can take 30–50s to wake up.",
       githubUrl: "https://github.com/Rk07roar",
       desc: "A config-driven civic platform for four city roles — admin, resident, and two commercial types — piloted on Jamshedpur but portable to any city.",
       bullets: [
@@ -94,7 +96,9 @@
       tagline: "Linux Fundamentals Through Cloud & DevOps",
       period: "2025",
       featured: false,
-      live: false,
+      live: true,
+      liveUrl: "https://linuxlearny.netlify.app/",
+      liveNote: "Live production deployment on Netlify.",
       githubUrl: "https://github.com/Rk07roar",
       desc: "A split-screen simulated Linux terminal — 248 auto-checked lessons across 25 modules, running entirely client-side.",
       bullets: [
@@ -104,23 +108,6 @@
         "Built with TypeScript + xterm.js — negligible CPU footprint, no server, no accounts."
       ],
       tech: ["TypeScript", "Vite", "xterm.js"]
-    },
-    {
-      id: "carprice",
-      icon: "fa-solid fa-car",
-      title: "Car Price Prediction",
-      tagline: "Regression Model as a REST API",
-      period: "2024",
-      featured: false,
-      live: false,
-      githubUrl: "https://github.com/Rk07roar",
-      desc: "A benchmarked regression pipeline for used-car price prediction, shipped as a REST API.",
-      bullets: [
-        "Trained and benchmarked Linear Regression, Random Forest, and XGBoost models.",
-        "Deployed the best-performing model as a REST API (FastAPI/Flask).",
-        "Hyperparameter tuning across model families to balance accuracy and latency."
-      ],
-      tech: ["Python", "scikit-learn", "XGBoost", "FastAPI"]
     }
   ];
 
